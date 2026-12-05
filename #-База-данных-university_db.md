@@ -1,11 +1,5 @@
 **Учёт студентов, преподавателей, предметов и выставленных оценок в учебном заведении**
 
-![MySQL](https://img.shields.io/badge/MySQL-8.0.16%2B-4479A1?logo=mysql&logoColor=white)
-![Engine](https://img.shields.io/badge/Engine-InnoDB-00758F)
-![Charset](https://img.shields.io/badge/Charset-utf8mb4-38A169)
-![Tables](https://img.shields.io/badge/Tables-10-blueviolet)
-![Tests](https://img.shields.io/badge/Tests-14%2F14-brightgreen)
-
 [Обзор](#-обзор) · [ER-диаграмма](#-er-диаграмма) · [Таблицы](#-описание-таблиц) · [Связи](#-сводка-связей) · [Ограничения](#-ограничения-целостности) · [Требования](#-покрытие-требований)
 
 </div>
